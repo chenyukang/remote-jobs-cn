@@ -83,4 +83,4 @@
 - 行业：多模态 AI 服务
 - 技术：模型 API 网关、SSE、云基础设施
 
-[灵鹿 Link 远程运维招聘与投递 - 电鸭](https://eleduck.com/posts/pqfyld)
+[灵鹿 Link 远程运维招聘与投递](https://github.com/TokenRollAI/talent-hub-cn/issues/49)
