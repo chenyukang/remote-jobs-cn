@@ -77,3 +77,10 @@
 
 职位不多，也许招满了。
 [Logseq 远程招聘一位开发工程师 [40k ~ 65k] - V2EX](https://www.v2ex.com/t/808850)
+
+## [灵鹿 Link](https://linglulink.com/)
+- 职位：运维与基础设施负责人（全国全职远程）
+- 行业：多模态 AI 服务
+- 技术：模型 API 网关、SSE、云基础设施
+
+[灵鹿 Link 远程运维招聘与投递](https://github.com/TokenRollAI/talent-hub-cn/issues/49)
